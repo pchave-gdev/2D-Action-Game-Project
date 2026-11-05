@@ -1,17 +1,25 @@
+using Godot;
 using System;
 
 public enum StateName
 {
-	Moving = 0,
-	Jumping = 1,
-	Atacking = 2
+	MOVE = 0,
+	JUMP = 1,
+	ATTACK1 = 2,
+	IDLE = 3,
+	FALL = 4,
+	ATTACK2 = 5,
+	ATTACK3 = 6
 }
 
-abstract class State
+public abstract partial  class State : Node
 {
-	public abstract int getStateName();
+	public abstract StateName getStateName();
 
-	public abstract void EnterState();
-	public abstract void EnterState(State fromState);
-	public abstract void ExitState(State toState);
+	public abstract void EnterState(StateMachine stateMachine);
+	public abstract void ExitState();
+
+	public abstract void update(double delta, StateMachine stateMachine);
+
+	public abstract void stateInput(InputEvent inputEvent, StateMachine stateMachine);
 }
