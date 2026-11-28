@@ -1,0 +1,73 @@
+[gd_scene format=3 uid="uid://cvmxycphfu141"]
+
+[ext_resource type="Script" uid="uid://n05fjswe3x0f" path="res://Objects/CannonBall.cs" id="1_3318g"]
+[ext_resource type="Texture2D" uid="uid://pglqnbapugst" path="res://Assets/Cannon/Cannon Ball Explosion/1.png" id="2_yo3qj"]
+[ext_resource type="Texture2D" uid="uid://c4dqu27m88iur" path="res://Assets/Cannon/Cannon Ball Explosion/2.png" id="3_aeq0y"]
+[ext_resource type="Texture2D" uid="uid://b7vro2sb5c0mf" path="res://Assets/Cannon/Cannon Ball Explosion/3.png" id="4_kf7bw"]
+[ext_resource type="Texture2D" uid="uid://dsfl74c72rmoi" path="res://Assets/Cannon/Cannon Ball Explosion/4.png" id="5_0dgrc"]
+[ext_resource type="Texture2D" uid="uid://bp7k26jygdjxs" path="res://Assets/Cannon/Cannon Ball Explosion/5.png" id="6_su0ru"]
+[ext_resource type="Texture2D" uid="uid://c2cd2ls0b4b61" path="res://Assets/Cannon/Cannon Ball Explosion/6.png" id="7_0feot"]
+[ext_resource type="Texture2D" uid="uid://2i8j076yeqwq" path="res://Assets/Cannon/Cannon Ball Explosion/7.png" id="8_i3q5y"]
+[ext_resource type="Texture2D" uid="uid://1jtvhaq4t4dh" path="res://Assets/Cannon/Cannon Ball Idle/1.png" id="9_n5pri"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a8ku5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_yo3qj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_aeq0y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_kf7bw")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_0dgrc")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_su0ru")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_0feot")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_i3q5y")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"Explosion",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("9_n5pri")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_a8ku5"]
+radius = 7.0
+
+[node name="CannonBall" type="Node2D" unique_id=1558233768 node_paths=PackedStringArray("collisionArea", "cannonBallSprite")]
+script = ExtResource("1_3318g")
+collisionArea = NodePath("CannonBallAnimated/Area2D")
+cannonBallSprite = NodePath("CannonBallAnimated")
+speed = 250
+
+[node name="CannonBallAnimated" type="AnimatedSprite2D" parent="." unique_id=464906942]
+sprite_frames = SubResource("SpriteFrames_a8ku5")
+animation = &"Explosion"
+frame = 7
+frame_progress = 1.0
+
+[node name="Area2D" type="Area2D" parent="CannonBallAnimated" unique_id=597963910]
+collision_layer = 0
+collision_mask = 7
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CannonBallAnimated/Area2D" unique_id=487185357]
+shape = SubResource("CircleShape2D_a8ku5")

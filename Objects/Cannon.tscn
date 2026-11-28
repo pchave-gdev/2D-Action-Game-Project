@@ -1,0 +1,143 @@
+[gd_scene format=3 uid="uid://idyug34gqowa"]
+
+[ext_resource type="Texture2D" uid="uid://xmkg4ccyql0h" path="res://Assets/Cannon/Cannon Idle/1.png" id="1_d8m8w"]
+[ext_resource type="Script" uid="uid://81cqty6ik6uw" path="res://Objects/Cannon.cs" id="1_g0g4g"]
+[ext_resource type="Texture2D" uid="uid://bck1a2tpejj36" path="res://Assets/Cannon/Cannon Fire/4.png" id="1_ov8nb"]
+[ext_resource type="PackedScene" uid="uid://cvmxycphfu141" path="res://Objects/CannonBall.tscn" id="2_1kpdm"]
+[ext_resource type="Texture2D" uid="uid://c5vvop3i37lwb" path="res://Assets/Cannon/Cannon Fire/5.png" id="2_g0g4g"]
+[ext_resource type="Texture2D" uid="uid://o5rpq0qgs1gw" path="res://Assets/Cannon/Cannon Fire/6.png" id="3_1kpdm"]
+[ext_resource type="Texture2D" uid="uid://drlc6m7bil7xb" path="res://Assets/Cannon/Cannon Fire/1.png" id="4_0a3e8"]
+[ext_resource type="Texture2D" uid="uid://b3uh4xp6l0ar0" path="res://Assets/Cannon/Cannon Fire/2.png" id="5_uusmj"]
+[ext_resource type="Texture2D" uid="uid://dxwvhfhq8b3cl" path="res://Assets/Cannon/Cannon Fire/3.png" id="6_b6jih"]
+[ext_resource type="Texture2D" uid="uid://crepomym3b6t2" path="res://Assets/Cannon/Cannon Hit/1.png" id="7_lkos7"]
+[ext_resource type="Texture2D" uid="uid://cct6rhy4yl2dp" path="res://Assets/Cannon/Cannon Hit/2.png" id="8_0yaqf"]
+[ext_resource type="Texture2D" uid="uid://4v1wo4ft0wo7" path="res://Assets/Cannon/Cannon Hit/3.png" id="9_jg6qf"]
+[ext_resource type="Texture2D" uid="uid://tlt7fcua22i0" path="res://Assets/Cannon/Cannon Hit/4.png" id="10_d1svj"]
+[ext_resource type="Texture2D" uid="uid://lci4608pytu4" path="res://Assets/Cannon/Cannon Fire Effect/1.png" id="12_yp42a"]
+[ext_resource type="Texture2D" uid="uid://xyqk8ti3viei" path="res://Assets/Cannon/Cannon Fire Effect/2.png" id="13_01l4t"]
+[ext_resource type="Texture2D" uid="uid://c5qwdj8mq76ei" path="res://Assets/Cannon/Cannon Fire Effect/3.png" id="14_yfh5q"]
+[ext_resource type="Texture2D" uid="uid://siv7ev1silai" path="res://Assets/Cannon/Cannon Fire Effect/4.png" id="15_ce711"]
+[ext_resource type="Texture2D" uid="uid://bgt6qqqdspbec" path="res://Assets/Cannon/Cannon Fire Effect/5.png" id="16_tojma"]
+[ext_resource type="Texture2D" uid="uid://d05ododfkmuxm" path="res://Assets/Cannon/Cannon Fire Effect/6.png" id="17_sfh34"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a8ku5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_ov8nb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_g0g4g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_1kpdm")
+}],
+"loop": 0,
+"name": &"Fire",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_0a3e8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_uusmj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_b6jih")
+}],
+"loop": 0,
+"name": &"FireAntecipation",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_lkos7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_0yaqf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_jg6qf")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_d1svj")
+}],
+"loop": 0,
+"name": &"Hit",
+"speed": 7.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_d8m8w")
+}],
+"loop": 1,
+"name": &"Idle",
+"speed": 5.0
+}]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eu64u"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("12_yp42a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_01l4t")
+}, {
+"duration": 1.0,
+"texture": ExtResource("14_yfh5q")
+}, {
+"duration": 1.0,
+"texture": ExtResource("15_ce711")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_tojma")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_sfh34")
+}, {
+"duration": 1.0,
+"texture": null
+}],
+"loop": 0,
+"name": &"FireEffect",
+"speed": 16.0
+}]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_a8ku5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_a8ku5"]
+size = Vector2(30, 23)
+
+[node name="Cannon" type="Node2D" unique_id=129154073 node_paths=PackedStringArray("FireAnimatedSprite", "cannonAnimatedSprite", "fireTimer", "BallSpawner")]
+script = ExtResource("1_g0g4g")
+FireAnimatedSprite = NodePath("FireEffectAnimation")
+cannonAnimatedSprite = NodePath("CannonAnimation")
+fireTimer = NodePath("ShootTimer")
+BallSpawner = NodePath("CannonBallSpawner")
+cannonBallScene = ExtResource("2_1kpdm")
+
+[node name="CannonAnimation" type="AnimatedSprite2D" parent="." unique_id=1530069532]
+sprite_frames = SubResource("SpriteFrames_a8ku5")
+animation = &"Idle"
+
+[node name="FireEffectAnimation" type="AnimatedSprite2D" parent="." unique_id=1774352308]
+position = Vector2(-23, -2)
+sprite_frames = SubResource("SpriteFrames_eu64u")
+animation = &"FireEffect"
+frame = 6
+frame_progress = 1.0
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1347746914]
+collision_layer = 8
+physics_material_override = SubResource("PhysicsMaterial_a8ku5")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1939554383]
+position = Vector2(0, 1.5)
+shape = SubResource("RectangleShape2D_a8ku5")
+
+[node name="CannonBallSpawner" type="Node2D" parent="." unique_id=798410938]
+position = Vector2(-16.405, 0)
+
+[node name="ShootTimer" type="Timer" parent="." unique_id=1235989379]

@@ -1,0 +1,236 @@
+[gd_scene format=3 uid="uid://bj088oiu5irhh"]
+
+[ext_resource type="Texture2D" uid="uid://c3mnxll3jf584" path="res://Assets/Pirate/15-Attack 1/Attack 1 01.png" id="1_b3jor"]
+[ext_resource type="Texture2D" uid="uid://dhrsmhgye5yqy" path="res://Assets/Pirate/15-Attack 1/Attack 1 02.png" id="2_ly36u"]
+[ext_resource type="Texture2D" uid="uid://hl0gtf6jtl53" path="res://Assets/Pirate/15-Attack 1/Attack 1 03.png" id="3_8smwc"]
+[ext_resource type="Texture2D" uid="uid://cek4ktapbg3gx" path="res://Assets/Pirate/16-Attack 2/Attack 2 01.png" id="4_saer5"]
+[ext_resource type="Texture2D" uid="uid://b6ycx31q7w618" path="res://Assets/Pirate/16-Attack 2/Attack 2 02.png" id="5_i2aay"]
+[ext_resource type="Texture2D" uid="uid://fpyr5jt7puhg" path="res://Assets/Pirate/16-Attack 2/Attack 2 03.png" id="6_3p5yl"]
+[ext_resource type="Texture2D" uid="uid://djcnxacko1nj0" path="res://Assets/Pirate/17-Attack 3/Attack 3 01.png" id="7_c7okj"]
+[ext_resource type="Texture2D" uid="uid://lop4mwmf1ylb" path="res://Assets/Pirate/17-Attack 3/Attack 3 02.png" id="8_rb1h6"]
+[ext_resource type="Texture2D" uid="uid://cdyneor84314t" path="res://Assets/Pirate/17-Attack 3/Attack 3 03.png" id="9_rtvjl"]
+[ext_resource type="Texture2D" uid="uid://dxdyj0ogbbvak" path="res://Assets/Pirate/07-Dead Hit/Dead Hit 01.png" id="10_jvmvv"]
+[ext_resource type="Script" uid="uid://yg0iyv04b3bw" path="res://Scripts/StateLabel.cs" id="11_l5qnb"]
+[ext_resource type="Texture2D" uid="uid://ujtpxagrxl3x" path="res://Assets/Pirate/07-Dead Hit/Dead Hit 02.png" id="11_ue6h0"]
+[ext_resource type="Script" uid="uid://cw7synqkr7b6i" path="res://Scripts/StateMachine.cs" id="12_bf7d7"]
+[ext_resource type="Texture2D" uid="uid://bw6f6k7l5v4y" path="res://Assets/Pirate/07-Dead Hit/Dead Hit 03.png" id="12_gyr8p"]
+[ext_resource type="Texture2D" uid="uid://cytclgw3rj44" path="res://Assets/Pirate/07-Dead Hit/Dead Hit 04.png" id="13_7arfv"]
+[ext_resource type="Texture2D" uid="uid://dq7qeuwb6axgg" path="res://Assets/Pirate/12-Fall Sword/Fall Sword 01.png" id="14_l8738"]
+[ext_resource type="Texture2D" uid="uid://dtr14nprhroq" path="res://Assets/Pirate/14-Hit Sword/Hit Sword 01.png" id="15_ldic5"]
+[ext_resource type="Texture2D" uid="uid://bet0au0ss60r6" path="res://Assets/Pirate/14-Hit Sword/Hit Sword 02.png" id="16_6e01y"]
+[ext_resource type="Texture2D" uid="uid://fm21rywaf2ei" path="res://Assets/Pirate/09-Idle Sword/Idle Sword 01.png" id="16_vwtj0"]
+[ext_resource type="Texture2D" uid="uid://b865xvc4ln44t" path="res://Assets/Pirate/09-Idle Sword/Idle Sword 02.png" id="17_0ntjy"]
+[ext_resource type="Texture2D" uid="uid://bqiwfxr1yw84b" path="res://Assets/Pirate/14-Hit Sword/Hit Sword 03.png" id="17_6uhg7"]
+[ext_resource type="Script" uid="uid://dav5h8k6qen16" path="res://Scripts/Player/Attack1State.cs" id="17_iimob"]
+[ext_resource type="Texture2D" uid="uid://ceb54ifkjs7xk" path="res://Assets/Pirate/14-Hit Sword/Hit Sword 04.png" id="18_1bs2d"]
+[ext_resource type="Texture2D" uid="uid://db630yrjjmdqr" path="res://Assets/Pirate/09-Idle Sword/Idle Sword 03.png" id="18_nesrn"]
+[ext_resource type="Texture2D" uid="uid://bsq47hu7is7yo" path="res://Assets/Pirate/09-Idle Sword/Idle Sword 04.png" id="19_cbvep"]
+[ext_resource type="Texture2D" uid="uid://budurqqv55dc" path="res://Assets/Pirate/09-Idle Sword/Idle Sword 05.png" id="20_7pfet"]
+[ext_resource type="Texture2D" uid="uid://cofi8vwdxp71w" path="res://Assets/Pirate/11-Jump Sword/Jump Sword 01.png" id="21_b7q0w"]
+[ext_resource type="Texture2D" uid="uid://bcard2cmyt7v4" path="res://Assets/Pirate/11-Jump Sword/Jump Sword 02.png" id="22_fhu0v"]
+[ext_resource type="Texture2D" uid="uid://xf2kyglp6o6p" path="res://Assets/Pirate/11-Jump Sword/Jump Sword 03.png" id="23_uhi0v"]
+[ext_resource type="Texture2D" uid="uid://c5qs282e2qmk3" path="res://Assets/Pirate/10-Run Sword/Run Sword 01.png" id="24_8qg4r"]
+[ext_resource type="Texture2D" uid="uid://d3i14jfggps4y" path="res://Assets/Pirate/10-Run Sword/Run Sword 02.png" id="25_sakjt"]
+[ext_resource type="Texture2D" uid="uid://j1u5tsln4x3m" path="res://Assets/Pirate/10-Run Sword/Run Sword 03.png" id="26_56ewo"]
+[ext_resource type="Texture2D" uid="uid://c0ntdecdno1eq" path="res://Assets/Pirate/10-Run Sword/Run Sword 04.png" id="27_1jucn"]
+[ext_resource type="Texture2D" uid="uid://c731sxuratych" path="res://Assets/Pirate/10-Run Sword/Run Sword 05.png" id="28_be21n"]
+[ext_resource type="Texture2D" uid="uid://c1381v5snul8l" path="res://Assets/Pirate/10-Run Sword/Run Sword 06.png" id="29_mbllu"]
+[ext_resource type="Script" uid="uid://c4s8ffl7aqdj2" path="res://Scripts/Player/PlayerIdleState.cs" id="32_4ewpo"]
+[ext_resource type="Script" uid="uid://caxsoh6by5nct" path="res://Scripts/Player/PlayerMoveState.cs" id="33_4ewpo"]
+[ext_resource type="Script" uid="uid://ds5job2dcg1g8" path="res://Scripts/Player/PlayerJumpState.cs" id="34_4ewpo"]
+[ext_resource type="Script" uid="uid://ba1c5h74ufpnk" path="res://Scripts/Player/PlayerFallState.cs" id="35_4ewpo"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_a8ku5"]
+radius = 8.0
+height = 24.0
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_a8ku5"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_b3jor")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_ly36u")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_8smwc")
+}],
+"loop": 0,
+"name": &"ATTACK_1",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("4_saer5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_i2aay")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_3p5yl")
+}],
+"loop": 0,
+"name": &"ATTACK_2",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("7_c7okj")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_rb1h6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_rtvjl")
+}],
+"loop": 0,
+"name": &"ATTACK_3",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("10_jvmvv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("11_ue6h0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("12_gyr8p")
+}, {
+"duration": 1.0,
+"texture": ExtResource("13_7arfv")
+}],
+"loop": 0,
+"name": &"DEATH",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("14_l8738")
+}],
+"loop": 0,
+"name": &"FALL",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("15_ldic5")
+}, {
+"duration": 1.0,
+"texture": ExtResource("16_6e01y")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_6uhg7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_1bs2d")
+}],
+"loop": 0,
+"name": &"HURT",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("16_vwtj0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("17_0ntjy")
+}, {
+"duration": 1.0,
+"texture": ExtResource("18_nesrn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("19_cbvep")
+}, {
+"duration": 1.0,
+"texture": ExtResource("20_7pfet")
+}],
+"loop": 1,
+"name": &"IDLE",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("21_b7q0w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("22_fhu0v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("23_uhi0v")
+}],
+"loop": 0,
+"name": &"JUMP",
+"speed": 10.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("24_8qg4r")
+}, {
+"duration": 1.0,
+"texture": ExtResource("25_sakjt")
+}, {
+"duration": 1.0,
+"texture": ExtResource("26_56ewo")
+}, {
+"duration": 1.0,
+"texture": ExtResource("27_1jucn")
+}, {
+"duration": 1.0,
+"texture": ExtResource("28_be21n")
+}, {
+"duration": 1.0,
+"texture": ExtResource("29_mbllu")
+}],
+"loop": 1,
+"name": &"RUN",
+"speed": 10.0
+}]
+
+[node name="Player" type="Node2D" unique_id=2130492478]
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=350620426]
+collision_mask = 13
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=668594150]
+position = Vector2(0, -1)
+shape = SubResource("CapsuleShape2D_a8ku5")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=984740257]
+sprite_frames = SubResource("SpriteFrames_a8ku5")
+animation = &"RUN"
+
+[node name="StateLabel" type="Label" parent="CharacterBody2D" unique_id=72398440 node_paths=PackedStringArray("stateMachine")]
+offset_left = -32.0
+offset_top = -48.0
+offset_right = 7.0
+offset_bottom = -25.0
+scale = Vector2(1.640001, 1)
+horizontal_alignment = 1
+script = ExtResource("11_l5qnb")
+stateMachine = NodePath("../../StateMachine")
+
+[node name="Player" type="Node" parent="CharacterBody2D" unique_id=2119343747]
+
+[node name="StateMachine" type="Node2D" parent="." unique_id=365839030 node_paths=PackedStringArray("characterBody", "animatedSprite", "starterState")]
+script = ExtResource("12_bf7d7")
+characterBody = NodePath("../CharacterBody2D")
+animatedSprite = NodePath("../CharacterBody2D/AnimatedSprite2D")
+starterState = NodePath("IdleState")
+
+[node name="IdleState" type="Node" parent="StateMachine" unique_id=898409153]
+script = ExtResource("32_4ewpo")
+
+[node name="MoveState" type="Node" parent="StateMachine" unique_id=1744091324]
+script = ExtResource("33_4ewpo")
+
+[node name="JumpState" type="Node" parent="StateMachine" unique_id=940036503]
+script = ExtResource("34_4ewpo")
+jumpForce = 400.0
+
+[node name="FallState" type="Node" parent="StateMachine" unique_id=937437357]
+script = ExtResource("35_4ewpo")
+
+[node name="Attack1State" type="Node" parent="StateMachine" unique_id=900558536]
+script = ExtResource("17_iimob")
